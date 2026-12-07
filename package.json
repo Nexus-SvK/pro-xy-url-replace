@@ -1,17 +1,22 @@
 {
   "name": "pro-xy-url-replace",
-  "version": "0.1.5",
+  "version": "1.0.0",
   "description": "Plugin for pro-xy, that allows to define url replace rules.",
   "main": "lib/proxyUrlReplace.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node --test 'test/*.test.js'"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "license": "ISC",
-  "bin": {},
-  "repository": "https://github.com/adros/pro-xy-url-replace.git",
+  "repository": "https://github.com/Nexus-SvK/pro-xy-url-replace.git",
   "author": "adros1@gmail.com",
-  "dependencies": {
-    "diff": "^3.0.1",
-    "log4js": "^0.6.38"
-  }
+  "contributors": [
+    "Matej Kapral"
+  ],
+  "files": [
+    "lib",
+    "scripts"
+  ]
 }
